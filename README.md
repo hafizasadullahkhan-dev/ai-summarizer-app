@@ -29,3 +29,14 @@ A production-ready, full-stack AI web application that transforms long texts and
 ai-summarizer-app/
 ├── Backend/    # Express API, Controllers, Services, Middleware
 └── frontend/   # React App, Components, API integration
+
+🚀 Running Locally
+(Detailed instructions are available in the Backend/README.md and frontend/README.md)
+
+Clone the repo: git clone https://github.com/hafizasadullahkhan-dev/ai-summarizer-app.git
+
+Setup Backend (Add .env with Gemini API key and run npm run dev).
+
+Setup Frontend (Add .env with API URL and run npm run dev).
+
+Developed by Hafiz Asadullah Khan.
