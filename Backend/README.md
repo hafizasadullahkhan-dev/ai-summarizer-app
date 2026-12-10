@@ -3,7 +3,7 @@
 A highly scalable, secure, and production-ready REST API that leverages the power of **Google Gemini AI** to summarize long texts into concise, meaningful bullet points.
 
 ## 🌐 Live Links
-- 🔗 **Frontend App:** [Click Here to View Frontend](https://your-frontend-link.vercel.app) *(Update after deployment)*
+- 🔗 **Frontend App:** [Click Here to View Frontend](https://ai-summarizer-app-azure.vercel.app/) *(Update after deployment)*
 - 🚀 **Live API Base URL:** [Click Here to View API](https://your-backend-link.onrender.com) *(Update after deployment)*
 - 🩺 **Health Check:** [Check Server Health Status](https://your-backend-link.onrender.com/health) *(Update after deployment)*
 

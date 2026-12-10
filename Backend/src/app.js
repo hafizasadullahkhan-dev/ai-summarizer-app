@@ -31,7 +31,7 @@ app.use(
   })
 );
 
-app.use(express.json({ limit: config.limits.maxBodySize }));
+app.use(express.json({ limit: '100kb' }));
 
 const apiLimiter = rateLimit({
   windowMs: config.rateLimit.windowMs,
