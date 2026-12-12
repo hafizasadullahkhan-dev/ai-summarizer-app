@@ -32,7 +32,7 @@ ai-summarizer-app/
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/hafizaasadullahkhan-dev/ai-summarizer-app.git
+   git clone https://github.com/hafizasadullahkhan-dev/ai-summarizer-app
    ```
 2. **Setup Backend:**
    Add `.env` with your Gemini API key and run `npm run dev`.
@@ -40,4 +40,4 @@ ai-summarizer-app/
    Add `.env` with API URL and run `npm run dev`.
 
 ---
-*Developed with ❤️ by [Hafiz Asadullah Khan](https://github.com/hafizaasadullahkhan-dev)*
+*Developed with ❤️ by [Hafiz Asadullah Khan](https://github.com/hafizasadullahkhan-dev)*
